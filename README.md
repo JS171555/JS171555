@@ -4,7 +4,7 @@
 
 ### Desenvolvedor Full Stack · JavaScript · TypeScript · Python
 
-Aplicações web, plataformas de gestão e integrações com APIs.
+Desenvolvo aplicações web, plataformas de gestão e integrações com APIs.
 
 <a href="https://github.com/JS171555">
   <img src="https://komarev.com/ghpvc/?username=JS171555&label=VISITAS%20AO%20PERFIL&style=for-the-badge&color=2F81F7" alt="Visitas ao perfil">
@@ -19,12 +19,12 @@ Aplicações web, plataformas de gestão e integrações com APIs.
 
 <p align="center">
   <a href="https://github.com/JS171555">
-    <img src="https://streak-stats.demolab.com/?user=JS171555&theme=github-dark-blue&background=0D1117&border=30363D&ring=2F81F7&fire=2F81F7&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949e&disable_animations=true" alt="Sequência de contribuições no GitHub" width="59%">
+    <img src="https://streak-stats.demolab.com/?user=JS171555&theme=github-dark-blue&background=0D1117&border=30363D&ring=2F81F7&fire=2F81F7&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949e&disable_animations=true&locale=pt_BR" alt="Sequência de contribuições no GitHub" width="59%">
   </a>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JS171555&theme=github_dark" alt="Linguagens mais usadas nos repositórios" width="39%">
 </p>
 
-## 📈 Atividade de contribuições
+## 📈 Minha atividade no GitHub
 
 <p align="center">
   <a href="https://github.com/JS171555">
@@ -32,7 +32,7 @@ Aplicações web, plataformas de gestão e integrações com APIs.
   </a>
 </p>
 
-## 🐍 Contribuições
+## 🐍 Animação das contribuições
 
 <div align="center">
   <picture>
